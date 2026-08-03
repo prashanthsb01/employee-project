@@ -4,10 +4,11 @@ pipeline {
     stages {
 
         stage('Checkout Code') {
-            steps {
-                git 'https://github.com/prashanthsb01/employee-project.git'
-            }
-        }
+    steps {
+        git branch: 'main',
+            url: 'https://github.com/prashanthsb01/employee-project.git'
+    }
+}
 
         stage('Build Docker Image') {
             steps {
